@@ -1,37 +1,37 @@
 [
   {
+    "name": "Topper",
+    "species": "White Shark",
+    "distance": 36.9,
+    "last_move": "2026-12-11T02:27:56Z",
+    "age_days": 0
+  },
+  {
     "name": "Ripple",
     "species": "White Shark",
     "distance": 37.8,
     "last_move": "2026-12-08T09:47:53Z",
-    "age_days": 1
+    "age_days": 2
   },
   {
     "name": "Brookes",
     "species": "White Shark",
     "distance": 52.3,
     "last_move": "2026-12-07T10:24:44Z",
-    "age_days": 2
+    "age_days": 3
   },
   {
     "name": "Cayo",
     "species": "White Shark",
     "distance": 63.4,
     "last_move": "2026-12-07T16:08:13Z",
-    "age_days": 2
+    "age_days": 3
   },
   {
-    "name": "Magnus",
+    "name": "Cross",
     "species": "White Shark",
-    "distance": 70.0,
-    "last_move": "2026-12-08T19:12:09Z",
-    "age_days": 1
-  },
-  {
-    "name": "Topper",
-    "species": "White Shark",
-    "distance": 72.5,
-    "last_move": "2026-12-09T11:35:53Z",
+    "distance": 68.9,
+    "last_move": "2026-12-11T00:21:07Z",
     "age_days": 0
   }
 ]
