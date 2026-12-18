@@ -4,14 +4,14 @@
     "species": "White Shark",
     "distance": 41.1,
     "last_move": "2026-12-15T20:15:50Z",
-    "age_days": 1
+    "age_days": 2
   },
   {
     "name": "Brookes",
     "species": "White Shark",
     "distance": 52.3,
     "last_move": "2026-12-07T10:24:44Z",
-    "age_days": 10
+    "age_days": 11
   },
   {
     "name": "Magnus",
@@ -25,13 +25,13 @@
     "species": "White Shark",
     "distance": 59.4,
     "last_move": "2026-12-16T11:33:34.946000Z",
-    "age_days": 1
+    "age_days": 2
   },
   {
     "name": "Baker",
     "species": "White Shark",
     "distance": 72.3,
     "last_move": "2026-12-16T17:30:18.061000Z",
-    "age_days": 0
+    "age_days": 1
   }
 ]
