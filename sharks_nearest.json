@@ -2,8 +2,8 @@
   {
     "name": "Topper",
     "species": "White Shark",
-    "distance": 35.0,
-    "last_move": "2027-01-01T05:27:22.792000Z",
+    "distance": 29.3,
+    "last_move": "2027-01-02T08:29:45.452000Z",
     "age_days": 0
   },
   {
@@ -11,27 +11,27 @@
     "species": "White Shark",
     "distance": 56.3,
     "last_move": "2026-12-30T00:52:42Z",
-    "age_days": 2
+    "age_days": 3
   },
   {
     "name": "Cross",
     "species": "White Shark",
     "distance": 56.7,
     "last_move": "2026-12-22T14:17:01Z",
-    "age_days": 10
+    "age_days": 11
   },
   {
     "name": "Ormond",
     "species": "White Shark",
     "distance": 59.4,
     "last_move": "2026-12-16T11:33:34.946000Z",
-    "age_days": 16
+    "age_days": 17
   },
   {
     "name": "Beau",
     "species": "Dusky Shark",
     "distance": 64.1,
     "last_move": "2027-01-01T01:51:31.960000Z",
-    "age_days": 0
+    "age_days": 1
   }
 ]
